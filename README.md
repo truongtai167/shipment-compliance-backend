@@ -226,46 +226,6 @@ pg_isready
 
 ---
 
-## Docker Compose Quick Start
-
-This starts both the NestJS backend and PostgreSQL locally:
-
-```bash
-docker compose up --build
-```
-
-After startup:
-
-```text
-Dashboard: http://localhost:3000
-Swagger:   http://localhost:3000/api-docs
-Database:  localhost:5432
-```
-
-Useful commands:
-
-| Command | Description |
-|---------|-------------|
-| `docker compose up --build` | Build and start backend + PostgreSQL |
-| `docker compose up -d --build` | Start in the background |
-| `docker compose logs -f backend` | Follow backend logs |
-| `docker compose down` | Stop containers |
-| `docker compose down -v` | Stop containers and delete the local database volume |
-| `docker compose --profile public up --build` | Start backend + PostgreSQL + ngrok public tunnel |
-
-The compose setup uses these defaults:
-
-| Variable | Value |
-|----------|-------|
-| `DB_HOST` | `postgres` |
-| `DB_PORT` | `5432` |
-| `DB_USERNAME` | `postgres` |
-| `DB_PASSWORD` | `postgres` |
-| `DB_DATABASE` | `logistics` |
-| `PORT` | `3000` |
-
----
-
 ## Running the Project
 
 ### Development (with hot-reload)
